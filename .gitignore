@@ -1,0 +1,30 @@
+# Environment variables
+.env
+
+# Database
+sat_vocab.db
+
+# Go build artifacts
+sat-vocab
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test files
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store

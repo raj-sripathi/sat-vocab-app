@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAT Vocabulary Practice</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SAT Vocabulary Practice</h1>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="stats">
+                <span id="progressText">Question 0 of 500</span>
+                <span id="scoreText">Correct: 0 | Incorrect: 0</span>
+                <span id="reviewText" class="review-badge" style="display: none;">Review Mode</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="question-card">
+                <div class="word-display">
+                    <h2 id="wordDisplay">Loading...</h2>
+                    <p class="word-label">What does this word mean?</p>
+                    <div class="example-sentence" id="exampleSentence"></div>
+                </div>
+
+                <div class="options" id="optionsContainer">
+                    <!-- Options will be inserted here by JavaScript -->
+                </div>
+
+                <div class="feedback" id="feedback" style="display: none;">
+                    <div class="feedback-message" id="feedbackMessage"></div>
+                    <div class="feedback-explanation" id="feedbackExplanation"></div>
+                </div>
+
+                <div class="button-group">
+                    <button id="skipBtn" class="btn btn-secondary">Skip Question</button>
+                    <button id="submitBtn" class="btn btn-primary">Submit Answer</button>
+                    <button id="nextBtn" class="btn btn-primary" style="display: none;">Next →</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Practice makes perfect! Keep learning new words every day.</p>
+            <p class="small">Words you get wrong will be asked again later for review.</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
